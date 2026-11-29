@@ -53,7 +53,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/4.jpg" alt="Lesson 04 thumbnail" width="320">
       </a>
       <h3>Lesson 04</h3>
-      <p><strong>Lesson 04</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/16J9y-QDPDs">▶ Watch Lesson</a>
     </td>
@@ -62,7 +61,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/5.jpg" alt="Lesson 05 thumbnail" width="320">
       </a>
       <h3>Lesson 05</h3>
-      <p><strong>Lesson 05</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/Dln7TnHoYb0">▶ Watch Lesson</a>
     </td>
@@ -71,7 +69,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/6.jpg" alt="Lesson 06 thumbnail" width="320">
       </a>
       <h3>Lesson 06</h3>
-      <p><strong>Lesson 06</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/ppt4sLyYH4M">▶ Watch Lesson</a>
     </td>
@@ -82,7 +79,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/7.jpg" alt="Lesson 07 thumbnail" width="320">
       </a>
       <h3>Lesson 07</h3>
-      <p><strong>Lesson 07</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/1MX5iRB6b7k">▶ Watch Lesson</a>
     </td>
@@ -91,7 +87,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/8.jpg" alt="Lesson 08 thumbnail" width="320">
       </a>
       <h3>Lesson 08</h3>
-      <p><strong>Lesson 08</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/NBpg_eRzvo0">▶ Watch Lesson</a>
     </td>
@@ -100,7 +95,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/9.jpg" alt="Lesson 09 thumbnail" width="320">
       </a>
       <h3>Lesson 09</h3>
-      <p><strong>Lesson 09</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/hhEx3doyJ_8">▶ Watch Lesson</a>
     </td>
@@ -111,7 +105,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/10.jpg" alt="Lesson 10 thumbnail" width="320">
       </a>
       <h3>Lesson 10</h3>
-      <p><strong>Lesson 10</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/SztrtAA3OJE">▶ Watch Lesson</a>
     </td>
@@ -120,7 +113,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/11.jpg" alt="Lesson 11 thumbnail" width="320">
       </a>
       <h3>Lesson 11</h3>
-      <p><strong>Lesson 11</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/vZldrIz4SNU">▶ Watch Lesson</a>
     </td>
@@ -129,7 +121,6 @@ The course consists of **13 lessons and learning resources**. New lessons will b
         <img src="Img/12.jpg" alt="Lesson 12 thumbnail" width="320">
       </a>
       <h3>Lesson 12</h3>
-      <p><strong>Lesson 12</strong></p>
       <p>Coming Soon</p>
       <a href="https://youtu.be/kGcXkpJFgqY">▶ Watch Lesson</a>
     </td>
