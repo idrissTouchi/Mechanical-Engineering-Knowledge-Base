@@ -136,7 +136,7 @@ The course consists of **13 lessons and learning resources**. New lessons will b
     </td>
     <td align="center" valign="top">
       <a href="https://youtu.be/p7ApxHk_v4w">
-        <img src="Img/14.jpg" alt="Complete Engineering Drawing Course" width="320">
+        <img src="Img/14.png" alt="Complete Engineering Drawing Course" width="320">
       </a>
       <h3>Full Course</h3>
       <p><strong>Engineering Drawing & Blueprint Reading</strong></p>
