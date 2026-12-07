@@ -20,121 +20,129 @@ The course consists of **13 lessons and learning resources**. New lessons will b
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://youtu.be/-uu09VnR4PU">
+      <a href="https://youtu.be/g6HjvQZVfvc">
         <img src="Img/1.jpg" alt="Lesson 01 - Introduction to Engineering Drawing" width="320">
       </a>
       <h3>Lesson 01</h3>
       <p><strong>Introduction to Engineering Drawing</strong></p>
       <p>Fundamentals and importance of engineering drawings.</p>
-      <a href="https://youtu.be/-uu09VnR4PU">▶ Watch Lesson</a>
+      <a href="https://youtu.be/g6HjvQZVfvc">▶ Watch Lesson</a>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="https://youtu.be/RS42ns2gisU">
+      <a href="https://youtu.be/aRkm1qFu8JM">
         <img src="Img/2.jpg" alt="Lesson 02 - Lines" width="320">
-      </a>
+      </a> 
       <h3>Lesson 02</h3>
-      <p><strong>Lines, Symbols and Drawing Conventions</strong></p>
-      <p>Object lines, hidden lines, center lines, dimensions, symbols, and drawing conventions.</p>
-      <a href="https://youtu.be/RS42ns2gisU">▶ Watch Lesson</a>
-    </td>
+      <p><strong>Lines</strong></p>
+      <p>Object lines, hidden lines, center lines</p>
+      <a href="https://youtu.be/aRkm1qFu8JM">▶ Watch Lesson</a>
+    </td> 
     <td width="33%" align="center" valign="top">
-      <a href="https://youtu.be/mqzdjnOdFbo">
+      <a href="https://youtu.be/QR0PfUJLmLY">
         <img src="Img/3.jpg" alt="Lesson 03 - Orthographic Projection" width="320">
       </a>
       <h3>Lesson 03</h3>
-      <p><strong>Orthographic Projection</strong></p>
-      <p>Understanding front, top, and side views of mechanical components.</p>
-      <a href="https://youtu.be/mqzdjnOdFbo">▶ Watch Lesson</a>
+      <p><strong>Symbols and Drawing Conventions</strong></p>
+      <p>dimensions, symbols, and drawing conventions</p>
+      <a href="https://youtu.be/QR0PfUJLmLY">▶ Watch Lesson</a>
     </td>
   </tr>
-  <tr>
+  <tr> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/16J9y-QDPDs">
+      <a href="https://youtu.be/swLXdUeUFWo">
         <img src="Img/4.jpg" alt="Lesson 04 thumbnail" width="320">
       </a>
       <h3>Lesson 04</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/16J9y-QDPDs">▶ Watch Lesson</a>
-    </td>
+      <p>Orthographic Projection</p>
+      <a href="https://youtu.be/swLXdUeUFWo">▶ Watch Lesson</a>
+    </td> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/Dln7TnHoYb0">
+      <a href="https://youtu.be/fAxhDjTbrGY">
         <img src="Img/5.jpg" alt="Lesson 05 thumbnail" width="320">
       </a>
       <h3>Lesson 05</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/Dln7TnHoYb0">▶ Watch Lesson</a>
-    </td>
+      <p>Isometric and Axonometric Drawing</p>
+      <a href="hhttps://youtu.be/fAxhDjTbrGY">▶ Watch Lesson</a>
+    </td> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/ppt4sLyYH4M">
+      <a href="https://youtu.be/zQ2dxmeSG8I">
         <img src="Img/6.jpg" alt="Lesson 06 thumbnail" width="320">
       </a>
       <h3>Lesson 06</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/ppt4sLyYH4M">▶ Watch Lesson</a>
+      <p>Sectional Views</p>
+      <a href="https://youtu.be/zQ2dxmeSG8I">▶ Watch Lesson</a>
     </td>
   </tr>
-  <tr>
+  <tr> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/1MX5iRB6b7k">
+      <a href="https://youtu.be/Fb5JPNJUi4A">
         <img src="Img/7.jpg" alt="Lesson 07 thumbnail" width="320">
       </a>
       <h3>Lesson 07</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/1MX5iRB6b7k">▶ Watch Lesson</a>
-    </td>
+      <p>Dimensioning Fundamentals</p>
+      <a href="https://youtu.be/Fb5JPNJUi4A">▶ Watch Lesson</a>
+    </td> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/NBpg_eRzvo0">
+      <a href="https://youtu.be/sPog8hmdgKI">
         <img src="Img/8.jpg" alt="Lesson 08 thumbnail" width="320">
       </a>
       <h3>Lesson 08</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/NBpg_eRzvo0">▶ Watch Lesson</a>
+      <p>Fits, Limits and Tolerances</p>
+      <a href="https://youtu.be/sPog8hmdgKI">▶ Watch Lesson</a>
     </td>
     <td align="center" valign="top">
-      <a href="https://youtu.be/hhEx3doyJ_8">
+      <a href="https://youtu.be/gC3Saw4XcOA">
         <img src="Img/9.jpg" alt="Lesson 09 thumbnail" width="320">
-      </a>
+      </a> 
       <h3>Lesson 09</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/hhEx3doyJ_8">▶ Watch Lesson</a>
+      <p>Surface Texture and Surface Finish</p>
+      <a href="https://youtu.be/gC3Saw4XcOA">▶ Watch Lesson</a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="https://youtu.be/SztrtAA3OJE">
+      <a href="https://youtu.be/5ZbEP1XKR-k">
         <img src="Img/10.jpg" alt="Lesson 10 thumbnail" width="320">
-      </a>
+      </a> 
       <h3>Lesson 10</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/SztrtAA3OJE">▶ Watch Lesson</a>
-    </td>
+      <p>Threads, Holes and Standard Features</p>
+      <a href="https://youtu.be/5ZbEP1XKR-k">▶ Watch Lesson</a>
+    </td> 
     <td align="center" valign="top">
-      <a href="https://youtu.be/vZldrIz4SNU">
+      <a href="https://youtu.be/OG93yUViaZs">
         <img src="Img/11.jpg" alt="Lesson 11 thumbnail" width="320">
       </a>
       <h3>Lesson 11</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/vZldrIz4SNU">▶ Watch Lesson</a>
+      <p>Geometric Features and Special Representations</p>
+      <a href="https://youtu.be/OG93yUViaZs">▶ Watch Lesson</a>
     </td>
     <td align="center" valign="top">
-      <a href="https://youtu.be/kGcXkpJFgqY">
+      <a href="https://youtu.be/Rv09rgx7k38">
         <img src="Img/12.jpg" alt="Lesson 12 thumbnail" width="320">
       </a>
       <h3>Lesson 12</h3>
-      <p>Coming Soon</p>
-      <a href="https://youtu.be/kGcXkpJFgqY">▶ Watch Lesson</a>
-    </td>
+      <p>Assembly Drawings and Bill of Materials (BOM)</p>
+      <a href="https://youtu.be/Rv09rgx7k38">▶ Watch Lesson</a>
+    </td> 
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="https://youtu.be/h_Ed_1YVzmY">
+      <a href="https://youtu.be/AacYCKJm4S4">
         <img src="Img/13.jpg" alt="Complete Engineering Drawing Course" width="320">
+      </a>
+      <h3>Lesson 13</h3>
+      <p>How to Read a Complete Mechanical Drawing</p>
+      <a href="https://youtu.be/AacYCKJm4S4">▶ Watch Lesson</a>
+    </td>
+    <td align="center" valign="top">
+      <a href="https://youtu.be/p7ApxHk_v4w">
+        <img src="Img/14.jpg" alt="Complete Engineering Drawing Course" width="320">
       </a>
       <h3>Full Course</h3>
       <p><strong>Engineering Drawing & Blueprint Reading</strong></p>
-      <p>All lessons in one video.</p>
-      <a href="https://youtu.be/h_Ed_1YVzmY">▶ Watch Full Course</a>
-    </td>
+      <p>All lessons in one video</p>
+      <a href="https://youtu.be/p7ApxHk_v4w">▶ Watch Full Course</a>
+    </td> 
   </tr>
 </table>
 
